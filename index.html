@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veloura — Summer 2026</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            animation: {
+              'spin-slow': 'spin 20s linear infinite',
+              'bounce-slow': 'bounce 3s infinite',
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      /* Ensure the Peach-White background is global */
+      :root {
+        background-color: #fffdf9;
+      }
+      body {
+        margin: 0;
+        background-color: #fffdf9;
+      }
+      /* Remove the Vite default centered box */
+      #root {
+        width: 100vw !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        text-align: left !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
